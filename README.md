@@ -152,3 +152,20 @@ I'm interested in connecting with developers, AI/ML enthusiasts, and people work
 </p>
 
 **"Learning by building. Improving by experimenting. Growing through consistency."**
+
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://githubusercontent.com"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://githubusercontent.com"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://githubusercontent.com"
+  />
+</picture>
+
