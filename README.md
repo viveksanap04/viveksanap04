@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Vivek Sanap
 
-<h3 align="center">AI/ML Engineer | Full Stack Developer | Aspiring AI Engineer</h3>
+<h3 align="center">AI/ML Engineer | Aspiring AI Engineer</h3>
 
 <p align="center">
-  Building practical applications by combining Software Development, Machine Learning, Deep Learning, and AI.
+  Building practical applications by combining  Machine Learning, Deep Learning, and AI.
 </p>
 
 <p align="center">
