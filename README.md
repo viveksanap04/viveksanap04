@@ -1,182 +1,151 @@
-# 👋 Hey, I'm Vivek Sanap
+# 👋 Hi, I'm Vivek Sanap
 
-<h3 align="center">Engineer | AI/ML Enthusiast | Building Intelligent Systems</h3>
+### Engineer | Aspiring AI/ML Engineer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+Deep+Learning;Turning+Real-World+Data+Into+Intelligence;Building+AI-Powered+Applications;Learning+Today.+Engineering+Tomorrow." alt="Typing SVG" />
-</p>
+I'm an engineer learning Artificial Intelligence and Machine Learning by building real-world projects.
 
-<p align="center">
-  <a href="https://github.com/viveksanap04">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/viveksanap04/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+Currently pursuing **PGCP-AI at C-DAC, Kharghar, Mumbai**.
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Learning+Artificial+Intelligence;Building+Machine+Learning+Projects;Exploring+Deep+Learning;Turning+Ideas+Into+Working+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Learning+Artificial+Intelligence;Building+Machine+Learning+Projects;Exploring+Deep+Learning;Turning+Ideas+Into+Working+Projects)" alt="Typing animation" />
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">GitHub\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">LinkedIn\</a>
+\</p>
 
 ---
 
-## 🧠 About Me
+## 🧑‍💻 About Me
 
-I'm an engineer passionate about understanding how technology works and using it to solve real-world problems.
-
-Currently pursuing **PGCP-AI at C-DAC, Kharghar, Mumbai**, I'm exploring Artificial Intelligence, Machine Learning, and Deep Learning while building practical applications.
-
-My journey combines software development with intelligent systems.
-
-- 🎓 Engineer pursuing PGCP-AI at C-DAC.
+- 🎓 Engineering graduate in Computer Science.
+- 📚 Currently studying PGCP-AI at C-DAC.
 - 💻 Background in Full Stack Development.
-- 🤖 Exploring Machine Learning and Deep Neural Networks.
-- 🐍 Working with Python, Data Analysis, Scikit-learn, TensorFlow, and Keras.
-- 🌐 Interested in integrating AI models into real-world software applications.
-- 🔬 Learning through experimentation, datasets, and practical projects.
-- 🎯 Working towards becoming an AI/ML Engineer capable of developing end-to-end intelligent applications.
+- 🤖 Learning Machine Learning and Deep Learning.
+- 🐍 Working with Python and data science libraries.
+- 🚀 Interested in building AI-powered applications.
 
-> I don't just want to understand algorithms. I want to understand how to use them to solve meaningful problems.
+**My goal:** To become an AI/ML Engineer who can build, train, evaluate, and deploy intelligent applications.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 My Projects
 
-### 🌡️ 01. IoT-Based Temperature & Humidity Prediction System
+### 1. 🌡️ Temperature & Humidity Prediction Using IoT and ML
 
-**From physical sensor readings to predictive intelligence.**
+I'm collecting real-world temperature and humidity data using an ESP32 and DHT22 sensor.
 
-An end-to-end project combining IoT, cloud-based data collection, Data Analytics, Machine Learning, and Deep Learning.
+The readings are stored in Firebase and used to train Machine Learning and Deep Learning models.
 
-**Technology Stack:**
+**What I'm doing:**
 
-`ESP32` `DHT22` `Firebase` `Python` `Scikit-learn` `TensorFlow`
+- Collecting real-time sensor data.
+- Storing historical data in Firebase.
+- Analyzing temperature and humidity patterns.
+- Predicting future temperature and humidity.
+- Comparing traditional ML models with DNN models.
 
-**Project Development:**
+**Prediction targets:** 1-hour-ahead and 1-day-ahead forecasts.
 
-| Phase | Objective |
-|---|---|
-| Phase 1 | One-day dataset analysis and predictive modeling |
-| Phase 2 | Seven-day dataset analysis and daily pattern identification |
-| Phase 3 | Thirty-day dataset analysis and longer-term pattern exploration |
+**Technologies:** `ESP32` `DHT22` `Firebase` `Python` `Scikit-learn` `TensorFlow`
 
-**Prediction Goals:**
+### 2. 🤖 Remote AI/ML Job Bot
 
-- Temperature prediction.
-- Humidity prediction.
-- One-hour-ahead forecasting.
-- One-day-ahead forecasting.
-- Comparison between traditional ML and DNN models.
+I'm building a Python-based bot that collects remote AI/ML job opportunities and sends relevant job notifications through Telegram.
 
-**The bigger question:** Can we turn continuously collected environmental data into reliable predictions?
+**What it does:**
 
----
+- Collects jobs from APIs and RSS feeds.
+- Filters AI/ML-related opportunities.
+- Checks experience requirements.
+- Focuses on opportunities suitable for Indian applicants.
+- Sends job notifications through Telegram.
+- Runs automatically using GitHub Actions.
 
-### 🤖 02. Remote AI/ML Job Bot
-
-**Finding opportunities through automation.**
-
-An automated job collection and filtering system designed to discover remote AI/ML opportunities and deliver relevant notifications through Telegram.
-
-**Technology Stack:**
-
-`Python` `REST APIs` `RSS Feeds` `BeautifulSoup` `Telegram Bot` `GitHub Actions`
-
-**Core Objectives:**
-
-- Collect job opportunities automatically.
-- Identify relevant AI/ML roles.
-- Filter opportunities based on experience requirements.
-- Deliver notifications through Telegram.
-- Automate execution using GitHub Actions.
-
-**The bigger question:** How can automation make finding relevant opportunities easier and faster?
+**Technologies:** `Python` `REST APIs` `RSS` `BeautifulSoup` `Telegram Bot` `GitHub Actions`
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🛠️ Technologies & Skills
 
-### Programming Languages
+**Programming Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" alt="Programming Languages" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,javascript,html,css](https://skillicons.dev/icons?i=python,java,javascript,html,css)" alt="Programming languages" />
+\</p>
 
-### Artificial Intelligence & Data Science
+**AI, Machine Learning & Data Science**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" alt="AI and Deep Learning Technologies" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch](https://skillicons.dev/icons?i=tensorflow,pytorch)" alt="AI and deep learning" />
+\</p>
 
-- NumPy & Pandas
-- Matplotlib & Seaborn
+- NumPy, Pandas
+- Matplotlib, Seaborn
 - Scikit-learn
-- TensorFlow & Keras
+- TensorFlow and Keras
 - Machine Learning Algorithms
 - Deep Neural Networks
-- Data Preprocessing & Feature Engineering
-- Model Evaluation & Hyperparameter Tuning
+- Data Analysis and Model Evaluation
 
-### Full Stack Development
+**Web Development**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres" alt="Full Stack Technologies" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,postgres](https://skillicons.dev/icons?i=react,nodejs,express,postgres)" alt="Web development" />
+\</p>
 
-- HTML, CSS & JavaScript
 - React.js
-- Node.js & Express.js
+- Node.js and Express.js
 - PostgreSQL
+- HTML, CSS and JavaScript
 
-### Developer Tools & Platforms
+**Tools & Platforms**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,firebase,postman" alt="Developer Tools" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,anaconda,firebase,postman](https://skillicons.dev/icons?i=git,github,vscode,anaconda,firebase,postman)" alt="Developer tools" />
+\</p>
 
-- Git & GitHub
+- Git and GitHub
 - VS Code
 - Jupyter Notebook
 - Anaconda
 - Firebase
-- REST APIs
+- Postman
 
 ---
 
-## 🧪 Currently Exploring
+## 📚 Currently Learning
 
-My current learning journey is focused on developing a strong foundation in AI engineering.
-
-| Domain | Topics |
-|---|---|
-| Data Analytics | Data Cleaning, EDA, Statistics |
-| Machine Learning | Regression, Classification, Clustering |
-| Advanced ML | Ensemble Learning, Boosting |
-| Deep Learning | Neural Networks, Backpropagation |
-| Frameworks | TensorFlow, Keras, PyTorch |
-| Generative AI | LLMs, Hugging Face, Generative AI |
-| Programming | Python, DSA, Problem Solving |
+| Area             | What I'm Learning                          |
+| ---------------- | ------------------------------------------ |
+| Data Analytics   | Statistics, Data Cleaning, EDA             |
+| Machine Learning | Regression, Classification, Clustering     |
+| Advanced ML      | Random Forest, Boosting, Ensemble Learning |
+| Deep Learning    | ANN, CNN, Backpropagation                  |
+| Generative AI    | LLMs, Hugging Face                         |
+| Programming      | Python, DSA, Problem Solving               |
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=viveksanap04&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=viveksanap04&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=viveksanap04&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=viveksanap04\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics" />
+&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=viveksanap04&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=viveksanap04\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viveksanap04&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Programming Languages" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=viveksanap04&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=viveksanap04\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" />
+\</p>
 
 ---
-
 
 ## 🌳 My GitHub Contribution Garden
 
-\<p align="center">   \<img     src="[https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)"     alt="Vivek's GitHub Contribution Garden"     width="100%"   /> \</p>
+Each day in my GitHub contribution history is represented by a patch of soil. More contributions help the tree grow.
 
-\<p align="center">   \<b>🌱 Every contribution helps the forest grow.\</b> \</p>
-
-### 🌱 Tree Growth
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)" alt="My GitHub Contribution Garden" width="100%" /> \</p>
 
 | Daily Contributions | Tree |
 | :-----------------: | :--: |
@@ -185,63 +154,27 @@ My current learning journey is focused on developing a strong foundation in AI e
 |         6–10        |  🌲  |
 |         11+         |  🌳  |
 
+\<p align="center">   \<i>Small contributions. Growing trees. A stronger forest.\</i> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+I'm happy to connect with developers, AI/ML learners, and people working on interesting technology projects.
+
 \<p align="center">
-&#x20; \<i>"Small contributions. Growing trees. A stronger forest."\</i>
+&#x20; \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
 \</p>
 
+\<p align="center">
+&#x20; \<b>Learning by building. Improving with every project.\</b>
+\</p>
 
-<p align="center">
-  <b>🌱 Every contribution plants a seed. Every day helps the forest grow.</b>
-</p>
-
-### 🌿 My Garden Principles
-
-- 🌱 Every contribution counts, even a single one.
-- 🌳 More contributions help a tree grow.
-- 💚 Every day is an opportunity to improve.
-- 🌲 Previously grown trees remain part of the forest.
-- 🌻 Consistency matters more than perfection.
-
-<p align="center">
-  <i>"Don't just count your contributions. Look at the forest you're growing."</i>
-</p>
-
----
-
-## 🌱 Beyond the Code
-
-I believe becoming a good engineer is not just about learning more technologies.
-
-It's about:
-
-- Understanding problems before writing code.
-- Building projects instead of only following tutorials.
-- Experimenting with different approaches.
-- Learning from failed experiments.
-- Writing understandable and maintainable code.
-- Continuously improving problem-solving skills.
-
-My goal is to grow from a software developer into an engineer who can design, build, and deploy intelligent applications.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI/ML enthusiasts, engineers, and people building interesting things with technology.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/viveksanap04/">
-    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="https://github.com/viveksanap04">
-    <img src="https://img.shields.io/badge/Explore_My_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <b>"Curiosity drives learning. Experiments create understanding. Engineering turns ideas into reality."</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="Footer Banner" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" alt="Footer" />
+\</p>
