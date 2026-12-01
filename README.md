@@ -123,7 +123,8 @@ I'm building a Python-based bot that collects remote AI/ML job opportunities and
 ---
 
 ## 🌳 My GitHub Contribution Garden
-![My GitHub Contribution Garden](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)
+
+![My Contribution Garden](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)
 
 | Daily Contributions | Tree |
 |:---:|:---:|
