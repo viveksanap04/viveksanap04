@@ -118,11 +118,7 @@ I'm building a Python-based bot that collects remote AI/ML job opportunities and
 
 ## 📊 GitHub Statistics
 
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=viveksanap04&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=viveksanap04&theme=tokyonight&hide_border=true)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=viveksanap04&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -139,8 +135,9 @@ Each day in my GitHub contribution history is represented by a patch of soil. Mo
 | 6–10 | 🌲 |
 | 11+ | 🌳 |
 
-*Small contributions. Growing trees. A stronger forest.*
 
+*🌱 Every contribution plants a seed...*
+*Small contributions. Growing trees. A stronger forest.*
 ---
 
 ## 🤝 Connect With Me
