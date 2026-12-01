@@ -136,8 +136,8 @@ Each day in my GitHub contribution history is represented by a patch of soil. Mo
 | 11+ | 🌳 |
 
 
-*🌱 Every contribution plants a seed...*
-*Small contributions. Growing trees. A stronger forest.*
+*🌱 Every contribution plants a seed...*.
+*Small contributions -> Growing trees -> A stronger forest.*
 ---
 
 ## 🤝 Connect With Me
