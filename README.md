@@ -4,16 +4,11 @@
 
 I'm an engineer learning Artificial Intelligence and Machine Learning by building real-world projects.
 
-Currently pursuing **PGCP-AI at C-DAC, Kharghar, Mumbai**.
+🎓 Currently pursuing **PGCP-AI at C-DAC, Kharghar, Mumbai**.
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Learning+Artificial+Intelligence;Building+Machine+Learning+Projects;Exploring+Deep+Learning;Turning+Ideas+Into+Working+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Learning+Artificial+Intelligence;Building+Machine+Learning+Projects;Exploring+Deep+Learning;Turning+Ideas+Into+Working+Projects)" alt="Typing animation" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Learning+Artificial+Intelligence;Building+Machine+Learning+Projects;Exploring+Deep+Learning;Turning+Ideas+Into+Working+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Learning+Artificial+Intelligence;Building+Machine+Learning+Projects;Exploring+Deep+Learning;Turning+Ideas+Into+Working+Projects)" alt="Typing animation" /> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">GitHub\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">LinkedIn\</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">GitHub\</a> |   \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">LinkedIn\</a> \</p>
 
 ---
 
@@ -81,8 +76,8 @@ I'm building a Python-based bot that collects remote AI/ML job opportunities and
 &#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch](https://skillicons.dev/icons?i=tensorflow,pytorch)" alt="AI and deep learning" />
 \</p>
 
-- NumPy, Pandas
-- Matplotlib, Seaborn
+- NumPy and Pandas
+- Matplotlib and Seaborn
 - Scikit-learn
 - TensorFlow and Keras
 - Machine Learning Algorithms
@@ -145,7 +140,9 @@ I'm building a Python-based bot that collects remote AI/ML job opportunities and
 
 Each day in my GitHub contribution history is represented by a patch of soil. More contributions help the tree grow.
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)" alt="My GitHub Contribution Garden" width="100%" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)" alt="My GitHub Contribution Garden" width="100%" />
+\</p>
 
 | Daily Contributions | Tree |
 | :-----------------: | :--: |
@@ -154,7 +151,9 @@ Each day in my GitHub contribution history is represented by a patch of soil. Mo
 |         6–10        |  🌲  |
 |         11+         |  🌳  |
 
-\<p align="center">   \<i>Small contributions. Growing trees. A stronger forest.\</i> \</p>
+\<p align="center">
+&#x20; \<i>Small contributions. Growing trees. A stronger forest.\</i>
+\</p>
 
 ---
 
@@ -162,18 +161,9 @@ Each day in my GitHub contribution history is represented by a patch of soil. Mo
 
 I'm happy to connect with developers, AI/ML learners, and people working on interesting technology projects.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
 
-\<p align="center">
-&#x20; \<b>Learning by building. Improving with every project.\</b>
-\</p>
+\<p align="center">   \<b>Learning by building. Improving with every project.\</b> \</p>
 
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" alt="Footer" />
