@@ -169,30 +169,30 @@ My current learning journey is focused on developing a strong foundation in AI e
 
 ---
 
+
 ## 🌳 My GitHub Contribution Garden
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg"
-    alt="Vivek's GitHub Contribution Garden"
-    width="100%"
-  />
-</p>
+\<p align="center">   \<img     src="[https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)"     alt="Vivek's GitHub Contribution Garden"     width="100%"   /> \</p>
+
+\<p align="center">   \<b>🌱 Every contribution helps the forest grow.\</b> \</p>
+
+### 🌱 Tree Growth
+
+| Daily Contributions | Tree |
+| :-----------------: | :--: |
+|          0          |  🕳️ |
+|         1–5         |  🌱  |
+|         6–10        |  🌲  |
+|         11+         |  🌳  |
+
+\<p align="center">
+&#x20; \<i>"Small contributions. Growing trees. A stronger forest."\</i>
+\</p>
+
 
 <p align="center">
   <b>🌱 Every contribution plants a seed. Every day helps the forest grow.</b>
 </p>
-
-### 🌱 Garden Growth Rules
-
-Every day in my GitHub contribution history represents a patch of soil. The number of contributions determines how its tree grows.
-
-| Daily Contributions | Garden Growth | Meaning |
-|:---:|:---:|---|
-| 0 | 🕳️ Empty Soil | Waiting for a seed |
-| 1–5 | 🌱 Seedling | A new beginning |
-| 6–10 | 🌲 Growing Tree | Progress and consistency |
-| 11+ | 🌳 Mature Tree | Strong growth |
 
 ### 🌿 My Garden Principles
 
