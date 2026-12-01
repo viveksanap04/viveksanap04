@@ -123,9 +123,6 @@ I'm building a Python-based bot that collects remote AI/ML job opportunities and
 ---
 
 ## 🌳 My GitHub Contribution Garden
-
-Each day in my GitHub contribution history is represented by a patch of soil. More contributions help the tree grow.
-
 ![My GitHub Contribution Garden](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)
 
 | Daily Contributions | Tree |
@@ -136,8 +133,8 @@ Each day in my GitHub contribution history is represented by a patch of soil. Mo
 | 11+ | 🌳 |
 
 
-*🌱 Every contribution plants a seed...*.
-*Small contributions -> Growing trees -> A stronger forest.*
+*🌱 Every small contribution plants a seed *.
+-> Growing trees -> A stronger forest.*
 ---
 
 ## 🤝 Connect With Me
