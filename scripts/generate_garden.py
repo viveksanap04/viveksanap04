@@ -1,4 +1,3 @@
-
 import os
 import json
 import urllib.request
@@ -81,7 +80,7 @@ MARGIN = 35
 TOTAL_WEEKS = len(calendar["weeks"])
 
 WIDTH = MARGIN * 2 + TOTAL_WEEKS * (CELL + GAP)
-HEIGHT = 310
+HEIGHT = 180
 
 svg = [
     f'<svg xmlns="http://www.w3.org/2000/svg" '
@@ -92,12 +91,7 @@ svg = [
 
     f'<text x="{MARGIN}" y="35" fill="#a7edb5" '
     f'font-size="23" font-weight="bold">'
-    f'Vivek\'s Contribution Garden 🌳</text>',
-
-    f'<text x="{MARGIN}" y="62" fill="#b2c8b8" '
-    f'font-size="13">'
-    f'Every contribution plants a seed. Every day helps it grow.'
-    f'</text>'
+    f'Vivek\'s Contribution Garden</text>'
 ]
 
 # ==========================================
@@ -119,18 +113,18 @@ for index, day in enumerate(days):
     col = index // 7
 
     x = MARGIN + col * (CELL + GAP)
-    y = 85 + row * (CELL + GAP)
+    y = 55 + row * (CELL + GAP)
 
     count = day["contributionCount"]
 
-    # Rule 1: Zero contributions
+    # 0 contributions: Empty soil
     if count == 0:
 
         emoji = "🕳️"
         color = "#49382b"
         tree_counts["empty"] += 1
 
-    # Rule 2: 1 to 5 contributions
+    # 1 to 5 contributions: Seedling
     elif 1 <= count <= 5:
 
         emoji = "🌱"
@@ -138,7 +132,7 @@ for index, day in enumerate(days):
         tree_counts["seedling"] += 1
         total_trees += 1
 
-    # Rule 3: 6 to 10 contributions
+    # 6 to 10 contributions: Growing tree
     elif 6 <= count <= 10:
 
         emoji = "🌲"
@@ -146,7 +140,7 @@ for index, day in enumerate(days):
         tree_counts["growing"] += 1
         total_trees += 1
 
-    # Rule 4: 11 or more contributions
+    # 11 or more contributions: Mature tree
     else:
 
         emoji = "🌳"
@@ -169,42 +163,17 @@ for index, day in enumerate(days):
         f'text-anchor="middle">{emoji}</text>'
     )
 
-    # Contribution information on hover
+    # Show contribution details on hover
     svg.append(
         f'<title>{escape(day["date"])}: '
         f'{count} contributions</title>'
     )
 
 # ==========================================
-# 5. GARDEN LEGEND
+# 5. GARDEN STATISTICS
 # ==========================================
 
-legend_y = 260
-
-legend_items = [
-    ("🕳️", "0 Contributions"),
-    ("🌱", "1–5 Contributions"),
-    ("🌲", "6–10 Contributions"),
-    ("🌳", "11+ Contributions")
-]
-
-legend_x = MARGIN
-
-for emoji, label in legend_items:
-
-    svg.append(
-        f'<text x="{legend_x}" y="{legend_y}" '
-        f'font-size="13" fill="#a7edb5">'
-        f'{emoji} {escape(label)}</text>'
-    )
-
-    legend_x += 170
-
-# ==========================================
-# 6. GARDEN STATISTICS
-# ==========================================
-
-stats_y = 290
+stats_y = 145
 
 svg.append(
     f'<text x="{MARGIN}" y="{stats_y}" '
@@ -217,7 +186,7 @@ svg.append(
 svg.append("</svg>")
 
 # ==========================================
-# 7. SAVE SVG FILE
+# 6. SAVE SVG FILE
 # ==========================================
 
 os.makedirs("dist", exist_ok=True)
