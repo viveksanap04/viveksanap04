@@ -166,13 +166,37 @@ My current learning journey is focused on developing a strong foundation in AI e
 
 ---
 
-## 🐍 Contribution Journey
+
+## 🌳 My GitHub Contribution Garden
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+  <img
+    src="https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg"
+    alt="Vivek's GitHub Contribution Garden"
+    width="100%"
+  />
 </p>
 
----
+
+### 🌱 Rules of the Garden
+
+| GitHub Contributions | Garden Growth | Meaning |
+|:---:|:---:|---|
+| 0 | 🕳️ Empty Soil | Waiting for a seed |
+| 1–2 | 🌱 Seedling | A new beginning |
+| 3–5 | 🌿 Young Tree | Early growth |
+| 6–9 | 🌲 Growing Tree | Strong progress |
+| 10+ | 🌳 Mature Tree | Consistent effort |
+
+
+<p align="center">
+  <i>Every contribution plants a seed. Every day helps it grow.</i>
+</p>
+
+<p align="center">
+  <b>🌱 Every contribution plants a seed. Every challenge strengthens the roots. Every day is an opportunity to grow. 🌳</b>
+</p>
+
 
 ## 🌱 Beyond the Code
 
