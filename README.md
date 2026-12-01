@@ -1,19 +1,19 @@
 # 👋 Hey, I'm Vivek Sanap
 
-<h3 align="center">Engineer | AI/ML Enthusiast | Building Intelligent Systems</h3>
+\<h3 align="center">Engineer | AI/ML Enthusiast | Building Intelligent Systems\</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+Deep+Learning;Turning+Real-World+Data+Into+Intelligence;Building+AI-Powered+Applications;Learning+Today.+Engineering+Tomorrow." alt="Typing SVG" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+Deep+Learning;Turning+Real-World+Data+Into+Intelligence;Building+AI-Powered+Applications;Learning+Today.+Engineering+Tomorrow](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=700\&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+Deep+Learning;Turning+Real-World+Data+Into+Intelligence;Building+AI-Powered+Applications;Learning+Today.+Engineering+Tomorrow)." alt="Typing SVG" />
+\</p>
 
-<p align="center">
-  <a href="https://github.com/viveksanap04">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/viveksanap04/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -46,17 +46,19 @@ My journey combines software development with intelligent systems.
 An end-to-end project combining IoT, cloud-based data collection, Data Analytics, Machine Learning, and Deep Learning.
 
 **Technology Stack:**
+
 `ESP32` `DHT22` `Firebase` `Python` `Scikit-learn` `TensorFlow`
 
 **Project Development:**
 
-| Phase | Objective |
-|---|---|
-| Phase 1 | One-day dataset analysis and predictive modeling |
-| Phase 2 | Seven-day dataset analysis and daily pattern identification |
+| Phase   | Objective                                                       |
+| ------- | --------------------------------------------------------------- |
+| Phase 1 | One-day dataset analysis and predictive modeling                |
+| Phase 2 | Seven-day dataset analysis and daily pattern identification     |
 | Phase 3 | Thirty-day dataset analysis and longer-term pattern exploration |
 
 **Prediction Goals:**
+
 - Temperature prediction.
 - Humidity prediction.
 - One-hour-ahead forecasting.
@@ -78,6 +80,7 @@ An automated job collection and filtering system designed to discover remote AI/
 `Python` `REST APIs` `RSS Feeds` `BeautifulSoup` `Telegram Bot` `GitHub Actions`
 
 **Core Objectives:**
+
 - Collect job opportunities automatically.
 - Identify relevant AI/ML roles.
 - Filter opportunities based on experience requirements.
@@ -92,15 +95,15 @@ An automated job collection and filtering system designed to discover remote AI/
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,javascript,html,css](https://skillicons.dev/icons?i=python,java,javascript,html,css)" />
+\</p>
 
 ### Artificial Intelligence & Data Science
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch](https://skillicons.dev/icons?i=tensorflow,pytorch)" />
+\</p>
 
 - NumPy & Pandas
 - Matplotlib & Seaborn
@@ -113,9 +116,9 @@ An automated job collection and filtering system designed to discover remote AI/
 
 ### Full Stack Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,express,postgres](https://skillicons.dev/icons?i=react,nodejs,express,postgres)" />
+\</p>
 
 - HTML, CSS & JavaScript
 - React.js
@@ -124,9 +127,9 @@ An automated job collection and filtering system designed to discover remote AI/
 
 ### Developer Tools & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda,firebase,postman" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,anaconda,firebase,postman](https://skillicons.dev/icons?i=git,github,vscode,anaconda,firebase,postman)" />
+\</p>
 
 - Git & GitHub
 - VS Code
@@ -141,62 +144,57 @@ An automated job collection and filtering system designed to discover remote AI/
 
 My current learning journey is focused on developing a strong foundation in AI engineering.
 
-| Domain | Topics |
-|---|---|
-| Data Analytics | Data Cleaning, EDA, Statistics |
+| Domain           | Topics                                 |
+| ---------------- | -------------------------------------- |
+| Data Analytics   | Data Cleaning, EDA, Statistics         |
 | Machine Learning | Regression, Classification, Clustering |
-| Advanced ML | Ensemble Learning, Boosting |
-| Deep Learning | Neural Networks, Backpropagation |
-| Frameworks | TensorFlow, Keras, PyTorch |
-| Generative AI | LLMs, Hugging Face, Generative AI |
-| Programming | Python, DSA, Problem Solving |
+| Advanced ML      | Ensemble Learning, Boosting            |
+| Deep Learning    | Neural Networks, Backpropagation       |
+| Frameworks       | TensorFlow, Keras, PyTorch             |
+| Generative AI    | LLMs, Hugging Face, Generative AI      |
+| Programming      | Python, DSA, Problem Solving           |
 
 ---
 
 ## 📊 GitHub Activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=viveksanap04&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=viveksanap04&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=viveksanap04&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=viveksanap04\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
+&#x20; \<img height="170" src="[https://github-readme-streak-stats.herokuapp.com/?user=viveksanap04&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=viveksanap04\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=viveksanap04&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=viveksanap04&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=viveksanap04\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-
 ## 🌳 My GitHub Contribution Garden
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg"
-    alt="Vivek's GitHub Contribution Garden"
-    width="100%"
-  />
-</p>
+\<p align="center">   \<img     src="[https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg](https://raw.githubusercontent.com/viveksanap04/viveksanap04/output/contribution-garden.svg)"     alt="Vivek's GitHub Contribution Garden"     width="100%"   /> \</p>
 
+\<p align="center">   \<b>🌱 Every contribution plants a seed. Every day helps the forest grow.\</b> \</p>
 
-### 🌱 Rules of the Garden
+### 🌱 Garden Growth Rules
 
-| GitHub Contributions | Garden Growth | Meaning |
-|:---:|:---:|---|
-| 0 | 🕳️ Empty Soil | Waiting for a seed |
-| 1–2 | 🌱 Seedling | A new beginning |
-| 3–5 | 🌿 Young Tree | Early growth |
-| 6–9 | 🌲 Growing Tree | Strong progress |
-| 10+ | 🌳 Mature Tree | Consistent effort |
+Every day in my GitHub contribution history represents a patch of soil. The number of contributions determines how its tree grows.
 
+| Daily Contributions |  Garden Growth  |
+| :-----------------: | :-------------: |
+|          0          |  🕳️ Empty Soil | 
+|         1–5         |   🌱 Seedling   | 
+|         6–10        | 🌲 Growing Tree |
+|         11+         |  🌳 Mature Tree |
 
-<p align="center">
-  <i>Every contribution plants a seed. Every day helps it grow.</i>
-</p>
+### 🌿 My Garden Principles
 
-<p align="center">
-  <b>🌱 Every contribution plants a seed. Every challenge strengthens the roots. Every day is an opportunity to grow. 🌳</b>
-</p>
+- 🌱 Every contribution counts, even a single one.
+- 🌳 More contributions help a tree grow.
+- 💚 Every day is an opportunity to improve.
+- 🌲 Previously grown trees remain part of the forest.
+- 🌻 Consistency matters more than perfection.
 
+---
 
 ## 🌱 Beyond the Code
 
@@ -219,19 +217,19 @@ My goal is to grow from a software developer into an engineer who can design, bu
 
 I'm always interested in connecting with developers, AI/ML enthusiasts, engineers, and people building interesting things with technology.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/viveksanap04/">
-    <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/viveksanap04">
-    <img src="https://img.shields.io/badge/Explore_My_Code-GitHub-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/viveksanap04/](https://www.linkedin.com/in/viveksanap04/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/viveksanap04](https://github.com/viveksanap04)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore_My_Code-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore_My_Code-GitHub-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <b>"Curiosity drives learning. Experiments create understanding. Engineering turns ideas into reality."</b>
-</p>
+\<p align="center">
+&#x20; \<b>"Curiosity drives learning. Experiments create understanding. Engineering turns ideas into reality."\</b>
+\</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" />
+\</p>
